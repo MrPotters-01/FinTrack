@@ -1,5 +1,5 @@
-from DataBase import DataBase
-from mainProgramm import Ui_MainWindow
+from scr.DataBase import DataBase
+from scr.mainProgramm import Ui_MainWindow
 import pytest
 ### govnotest bruh :D
 

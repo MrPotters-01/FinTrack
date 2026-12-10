@@ -2,9 +2,9 @@ from PySide6.QtWidgets import QApplication, QMainWindow, QTableWidgetItem, QSyst
 from PySide6.QtWidgets import QMessageBox, QFileDialog, QWidget, QVBoxLayout, QInputDialog, QFontDialog
 from PySide6.QtGui import QIcon
 from PySide6.QtCore import QTimer
-from NewDesign import Ui_MainWindow
-from LogDesign import Ui_Dialog
-from DataBase import DataBase
+from design.NewDesign import Ui_MainWindow
+from design.LogDesign import Ui_Dialog
+from scr.DataBase import DataBase
 import sys
 import csv
 from matplotlib.backends.backend_qtagg import FigureCanvasQTAgg
