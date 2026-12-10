@@ -7,6 +7,13 @@ FinTrack - небольшое desktop приложение для записи �
 # На чем написан FinTrack?
 FinTrack написан на Python движке PySide6 (отдельная Python библиотека). В программе используются бибилотеки pandas ; csv ; sys ; sqlite3 ; matplotlib и тп. Дизайн FinTrack сделан с помощью QDesigner. В FinTrack есть тесты для базы данных. 
 
+#🛠️Установка зависимостей
+! Необходимо установить библиотеки 
+'''bash
+pip install PySide6
+pip install pandas 
+pip install matplotlib
+
 # Скриншоты FinTrack
 <img width="1366" height="768" alt="Manage2" src="https://github.com/user-attachments/assets/2ca0c7de-ed05-4136-b7e8-ca7b72a38565" />
 <img width="1366" height="768" alt="Manage1" src="https://github.com/user-attachments/assets/7763b582-b478-4fa1-92ef-dc0996bbae5a" />
