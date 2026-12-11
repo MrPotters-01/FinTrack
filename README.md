@@ -13,6 +13,7 @@ FinTrack написан на Python движке PySide6 (отдельная Pyt
 pip install PySide6
 pip install pandas 
 pip install matplotlib
+pip install sqlite3
 ```
 # 🕹️Использование
 ### !) Добавление записи: введите дату; категорию; сумму и тип (доход / расход). Перейдите в вид -> добавить в таблицу
